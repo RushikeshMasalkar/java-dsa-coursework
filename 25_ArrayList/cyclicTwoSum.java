@@ -23,14 +23,13 @@ public class cyclicTwoSum {
             }
 
             else if (list.get(lp) + list.get(rp) < target) {
-                lp = (lp+1) % n;
+                lp = (lp+1) % n;                           //////
             } else {
-                rp = (n+rp-1) % n;
+                rp = (n+rp-1) % n;                         //////  
             }
         }
         return false;
     }
-    
     public static void main(String[] args) {
         ArrayList<Integer> list = new ArrayList<>();
         
