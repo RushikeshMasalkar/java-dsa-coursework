@@ -19,6 +19,7 @@ public class anagrams {
         // }
         // return isAnagrams;
         // THIS GIVES WRONG RESULT; s1= 'az', s2="by"
+        
         if(s1.length()!=s2.length()){
             isAnagrams = false;
         }else{
