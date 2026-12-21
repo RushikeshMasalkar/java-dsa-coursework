@@ -10,6 +10,7 @@
  * descending and ascending numbers, factorial, sum of n numbers, and
  * removing duplicate characters.
  */
+
 public class basic {
     // Print n, n - 1, ... 1. The call happens after printing n.
     public static void printDec(int n) {
